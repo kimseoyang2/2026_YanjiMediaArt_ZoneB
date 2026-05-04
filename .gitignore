@@ -1,0 +1,17 @@
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+~$*
+
+# Unreal generated folders, if an Unreal project is added later
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Local reference exports
+2026_YanjiMediaArt_ZoneB_260430_direction_update.pdf
+2026_YanjiMediaArt_ZoneB_pdf_pages/
