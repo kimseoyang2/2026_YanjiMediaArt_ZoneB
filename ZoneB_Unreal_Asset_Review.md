@@ -8,18 +8,19 @@
 
 ## 후보 에셋 이미지
 
-![Unreal asset candidates](./assets/zoneb_unreal_asset_candidates.png)
+<img width="804" height="427" alt="{1DEEC7A4-962B-4FEF-BAEF-145037F1AC94}" src="https://github.com/user-attachments/assets/e570e8d4-0b16-4dd1-aeee-554a9dada7d3" />
+
 
 ## 후보 에셋 요약
 
 | 에셋 | 제작자 | 유형 | 비용 | 적합도 | 주요 활용 |
 |---|---|---|---|---|---|
-| Aurora Borealis | Karamai | 환경 / 하늘 VFX | 유료 | 높음 | 오로라 하늘, 몰입형 배경, 천장/대형 화면 연출 |
-| Dynamic Spline FX | Coreb Games | Niagara / Spline VFX | 유료 | 높음 | 빛의 경로, 에너지 라인, 관람 동선 시각화 |
-| Dynamic Spline FX 2 | Coreb Games | Niagara / Spline VFX | 유료 | 높음 | 고급 스플라인 기반 빛/움직임 연출 |
-| Free Galaxy Shader | Vefects | 머티리얼 / 셰이더 | 무료 | 중상 | 은하 질감, 발광 오브젝트, 우주적 표면 |
-| Hologram Shader | SERLO | 머티리얼 / 셰이더 | 무료 | 중상 | 홀로그램 오브젝트, 디지털 실루엣, 정보 레이어 |
-| Scanline | TwitchiVFX | VFX / 머티리얼 효과 | 유료 | 중간 | 스캔 효과, 디지털 왜곡, 미래적 오브젝트 처리 |
+| Aurora Borealis | [Karamai](https://fab.com/s/032d2a935ba2) | 환경 / 하늘 VFX | 유료 | 높음 | 오로라 하늘, 몰입형 배경, 천장/대형 화면 연출 |
+| Dynamic Spline FX | [Coreb Games](https://fab.com/s/4fdd7779fc4c) | Niagara / Spline VFX | 유료 | 높음 | 빛의 경로, 에너지 라인, 관람 동선 시각화 |
+| Dynamic Spline FX 2 | [Coreb Games](https://fab.com/s/5a655717160c) | Niagara / Spline VFX | 유료 | 높음 | 고급 스플라인 기반 빛/움직임 연출 |
+| Free Galaxy Shader | [Vefects](https://fab.com/s/dc17022445c3) | 머티리얼 / 셰이더 | 무료 | 중상 | 은하 질감, 발광 오브젝트, 우주적 표면 |
+| Hologram Shader | [SERLO](https://fab.com/s/32e6cb484b17) | 머티리얼 / 셰이더 | 무료 | 중상 | 홀로그램 오브젝트, 디지털 실루엣, 정보 레이어 |
+| Scanline | [TwitchiVFX](https://fab.com/s/2406f4b0209a) | VFX / 머티리얼 효과 | 유료 | 중간 | 스캔 효과, 디지털 왜곡, 미래적 오브젝트 처리 |
 
 ## 추천 우선순위
 
